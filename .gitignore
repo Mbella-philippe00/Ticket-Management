@@ -1,0 +1,60 @@
+# Laravel
+/vendor
+/node_modules
+
+# Environment
+.env
+.env.backup
+.env.production
+
+# Logs
+/storage/logs/*
+*.log
+
+# Cache
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Storage
+/storage/app/public
+/public/storage
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Composer
+composer.phar
+
+# Vite
+/public/hot
+
+# Docker
+docker-data/
+
+# Testing
+.phpunit.result.cache
+# Laravel Runtime
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+*.swp
+*.swo
+
+# Windows
+Desktop.ini

@@ -1,0 +1,19 @@
+<?php
+
+namespace Database\Factories;
+
+use Illuminate\Database\Eloquent\Factories\Factory;
+
+class CategoryFactory extends Factory
+{
+    public function definition(): array
+    {
+        return [
+            'name' => fake()->word(),
+            'description' => fake()->sentence(),
+            'icon' => 'heroicon-o-folder',
+            'color' => fake()->hexColor(),
+            'is_active' => true,
+        ];
+    }
+}

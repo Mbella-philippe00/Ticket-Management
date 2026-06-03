@@ -1,0 +1,84 @@
+{
+  "_AuthenticatedLayout-Cu7Bl7MP.js": {
+    "file": "assets/AuthenticatedLayout-Cu7Bl7MP.js",
+    "name": "AuthenticatedLayout",
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-Cidsgk5w.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/js/Pages/Assets/Index.vue": {
+    "file": "assets/Index-CWBYGThz.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Assets/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_AuthenticatedLayout-Cu7Bl7MP.js",
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/app-Cidsgk5w.css"
+    ]
+  },
+  "resources/js/Pages/Auth/Login.vue": {
+    "file": "assets/Login-Dshail9C.js",
+    "name": "Login",
+    "src": "resources/js/Pages/Auth/Login.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/app-Cidsgk5w.css"
+    ]
+  },
+  "resources/js/Pages/Dashboard/Index.vue": {
+    "file": "assets/Index-DC6Zh09a.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Dashboard/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_AuthenticatedLayout-Cu7Bl7MP.js",
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/app-Cidsgk5w.css"
+    ]
+  },
+  "resources/js/Pages/Tickets/Index.vue": {
+    "file": "assets/Index-Bih7hWgD.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Tickets/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_AuthenticatedLayout-Cu7Bl7MP.js",
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/app-Cidsgk5w.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-Bj--h3Cw.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/Pages/Assets/Index.vue",
+      "resources/js/Pages/Auth/Login.vue",
+      "resources/js/Pages/Dashboard/Index.vue",
+      "resources/js/Pages/Tickets/Index.vue"
+    ],
+    "css": [
+      "assets/app-Cidsgk5w.css"
+    ]
+  }
+}
